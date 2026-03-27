@@ -1,0 +1,16 @@
+# Build output
+bin/
+*.class
+
+# Eclipse metadata
+.settings/
+.metadata/
+
+# macOS
+.DS_Store
+._*
+
+# Editor swap files
+*.swp
+*.swo
+*~
